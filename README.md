@@ -28,6 +28,8 @@ Building software through hands-on projects while strengthening my foundations i
 **Tools**
 
 <p>
+  <img src="https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Code::Blocks-16A085?style=flat&logo=codeblocks&logoColor=white" />
   <img src="https://img.shields.io/badge/NetBeans-1B6AC6?style=flat&logo=apachenetbeanside&logoColor=white" />
 </p>
@@ -36,6 +38,7 @@ Building software through hands-on projects while strengthening my foundations i
 
 | Project | Description |
 |---|---|
+| Real-Time Dispatch and Cascade Failure Prevention: Push-Relabel and Beyond | Research paper exploring push-relabel and related algorithms for real-time dispatch and cascade failure prevention |
 | Tetris Game | Classic Tetris built using Object-Oriented Programming principles |
 | Library Management System | Database-driven system for managing library records and operations |
 
@@ -55,4 +58,5 @@ Building software through hands-on projects while strengthening my foundations i
 - Email: [rozah561@gmail.com](mailto:rozah561@gmail.com)
 - LinkedIn: [Zannatul Hasan Roza](https://www.linkedin.com/in/zannatul-hasan-roza-582b1736b/)
 
-
+---
+Thanks for visiting!
